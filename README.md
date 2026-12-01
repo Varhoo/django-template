@@ -8,7 +8,7 @@ Author: Pavel Studeník
 
 A generated project includes:
 
-- Django + Django REST framework on Python 3.13
+- Django 6.1 + Django REST framework on Python 3.13
 - `apps/core` starter app with basic views and tests
 - Docker image (Alpine + uWSGI) and `docker-compose` for local runs
 - Split settings (`basic` / `production`)
